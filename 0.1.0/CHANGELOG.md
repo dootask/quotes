@@ -1,5 +1,3 @@
-# Changelog — 0.1.0
-
 ## Initial Release
 
 - **Product & Service Price Catalog**: Manage SKUs, specifications, units, standard unit prices, default tax rates, and internal cost prices; supports live search insertion in quote editor and `.xlsx` bulk import/export.
