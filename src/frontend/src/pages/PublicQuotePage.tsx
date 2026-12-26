@@ -288,7 +288,7 @@ export function PublicQuotePage({ shareToken }: PublicQuotePageProps) {
         {!embedParams.hideHeader && (
           <header className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex min-w-0 items-center gap-2.5">
-              <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-[#84c56a] text-white">
+              <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl text-white shadow-xs" style={{ backgroundColor: '#F08242' }}>
                 <FileCheck2 className="h-4.5 w-4.5" />
               </span>
               <div className="min-w-0">

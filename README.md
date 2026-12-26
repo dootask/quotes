@@ -1,31 +1,38 @@
-# Quotes & Statements for DooTask
+# Quotes & Customer Statements
 
-Enterprise B2B CPQ quoting and customer statement/invoice confirmation plugin for DooTask v2, built with a **100% MoonBit 1.0 Native** single-binary backend (SQLite WAL) and a **React 19 + Tailwind v4 + Radix UI** frontend.
+Create polished customer quotes and periodic statements fast—with version history, margin visibility, and login-free online e-signature sign-off.
 
-## Key Capabilities
+<!-- github-only-start -->
+![Quotes & Customer Statements Preview](docs/preview.png)
+<!-- github-only-end -->
 
-- **Product & Service Price Catalog**: Manage SKUs, specifications, units, standard unit prices, default tax rates, and internal cost prices for live margin simulation, with one-click line insertion and `.xlsx` import/export.
-- **Professional Quotes & Periodic Statements (Invoices)**:
-  - Dual document modes: **Sales Quote** and **Periodic Statement / Commercial Invoice**.
-  - Automatic multi-line calculation: quantity × unit price, per-line & order-level discounts, multi-currency (`CNY` / `USD` / `EUR` / `HKD`), tax-exclusive / VAT separation (`0%` / `6%` / `9%` / `13%`), and internal gross profit/margin preview (strictly hidden from external customers).
-  - **Multi-Version Revisions (`v1 → v2 → v3`)**: Clone any quote into a new revision with full history and delta comparison without overwriting previous proposals.
-- **Login-Free Customer Portal, E-Signature & SHA-256 Tamper Lock**:
-  - Cryptographically random share links (`/apps/quotes/q/:token`) with optional passcode, expiry date, QR code, iframe embed snippet, and view tracking.
-  - Customers can review quotes without logging in, sign via **HTML5 Canvas handwritten signature** or one-click stamp confirmation, or submit revision feedback.
-  - Confirmation locks the quote with a server-side **SHA-256 content digest** (`HTTP 409 QUOTE_LOCKED` on mutation attempts) and sends instant DooTask notifications to the sales owner.
-- **A4 Print/PDF, DooTask Task Triggers & Dual-Sheet Excel Export**:
-  - Commercial A4 print/PDF sheet with company header, bank transfer details, RMB Chinese uppercase amount, terms, and verified signature certificate.
-  - One-click DooTask `addTask` for contract/billing follow-up, and dual-sheet `.xlsx` export via 60s one-time download link.
+## Key Features
 
-## Quick Development
+- **Product & Service Catalog**: Keep standard SKUs, unit prices, costs, and tax rates ready for instant quoting.
+- **Multi-Version Revisions**: Create V2/V3 revisions effortlessly and compare price changes across rounds.
+- **Tax & Private Margin Calc**: Compute discounts, taxes, and totals automatically while keeping internal margins hidden from clients.
+- **Online Client E-Signature**: Let customers review and sign quotes or statements online—automatically locking signed terms.
+- **Print-Ready A4 & Excel Export**: Print or save clean A4 quotes/statements as PDF and export summary ledgers.
 
-```bash
-# Backend tests (MoonBit Native)
-cd src/backend && moon test --target native
+## Ideal For
 
-# Frontend typecheck & build
-cd src/frontend && npx tsc --noEmit && pnpm build
+- Sales & Commercial: issue branded B2B quotes, manage negotiation versions, and close sign-offs online
+- Finance & Billing: send monthly or quarterly customer statements for quick confirmation
+- Service Providers: quote from standardized catalogs while protecting internal profit margins
 
-# Docker image (<= 35 MB)
-docker build -t dootask/quotes:0.1.0 -f src/Dockerfile src
-```
+## Quick Start
+
+1. Add your standard products or services (with optional cost prices) in the Catalog.
+2. Click New Quote or Statement, select line items, review totals, and generate a client link.
+3. Once your customer signs online, the document locks automatically and is ready for A4 print.
+
+<!-- github-only-start -->
+---
+
+## About DooTask
+
+This plugin is built for **[DooTask](https://github.com/kuaifan/dootask)**, an open-source project collaboration and team messaging platform. Install it with one click from the DooTask App Store.
+
+- Main Repository: [https://github.com/kuaifan/dootask](https://github.com/kuaifan/dootask)
+- Website: [https://www.dootask.com](https://www.dootask.com)
+<!-- github-only-end -->
