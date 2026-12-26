@@ -1,0 +1,20 @@
+name:
+  en: Quotes & Statements
+  zh: 客户报价单与对账确认
+description:
+  en: B2B CPQ quoting & customer statement center with product catalog, multi-version revisions, tax & margin calculation, login-free online e-signature confirmation with SHA-256 lock, A4 print/PDF, and Excel export.
+  zh: B2B 商务报价与周期对账确认中心，支持产品价格目录库、多版本报价修订与差价对比、多币种价税分离与毛利率测算、免登录客户在线查看与手写电子签字确认（SHA-256 防篡改锁定）、A4 打印级报价单/Invoice 及双工作表 Excel 导出。
+author: kuaifan
+website: https://www.dootask.com/
+github: https://github.com/dootask/quotes
+tags:
+  - 报价单
+  - 对账单
+  - 商务
+  - 电子签名
+  - quotes
+  - cpq
+  - invoice
+categories:
+  - finance
+  - productivity
