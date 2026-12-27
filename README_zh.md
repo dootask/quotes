@@ -3,7 +3,10 @@
 告别反复发 Word/Excel 改来改去的报价流程，在线快速生成专业报价单与月度对账单，发给客户免登录查看并手写签字锁版确认。
 
 <!-- github-only-start -->
-![客户报价单与对账确认界面预览](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="客户报价单与对账确认界面预览" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## 核心功能

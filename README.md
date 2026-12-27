@@ -3,7 +3,10 @@
 Create polished customer quotes and periodic statements fast—with version history, margin visibility, and login-free online e-signature sign-off.
 
 <!-- github-only-start -->
-![Quotes & Customer Statements Preview](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="Quotes & Customer Statements Preview" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## Key Features
