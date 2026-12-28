@@ -170,7 +170,7 @@ export function ShareModal({ quote, onClose, onUpdated }: ShareModalProps) {
     if (!activeQuote) return
     const picked = await pickDooTaskUsersAndDialogs()
     if (!picked) {
-      await showToast('info', '请在 DooTask 客户端内使用原生选人/选群推送')
+      await showToast('info', '请在工作台内使用原生选人/选群推送')
       return
     }
     const userIds = picked.users.map((u) => u.userid)

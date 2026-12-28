@@ -514,7 +514,7 @@ fn Store::seed_if_empty(
     (
       "cat-seed-1",
       "SKU-ENT-001",
-      "DooTask 企业私有化部署许可（年度）",
+      "企业协同平台私有化部署许可（年度）",
       "支持 200 坐席高可用集群部署、全量协作与插件生态授权",
       "software",
       "套/年",
@@ -610,7 +610,7 @@ fn Store::seed_if_empty(
     {
       catalog_item_id: "cat-seed-1",
       code: "SKU-ENT-001",
-      name: "DooTask 企业私有化部署许可（年度）",
+      name: "企业协同平台私有化部署许可（年度）",
       spec: "支持 200 坐席高可用集群部署、全量协作与插件生态授权",
       unit: "套/年",
       quantity: 1.0,
@@ -701,7 +701,7 @@ fn Store::seed_if_empty(
     {
       catalog_item_id: "cat-seed-1",
       code: "SKU-ENT-001",
-      name: "DooTask 企业私有化部署许可（年度）",
+      name: "企业协同平台私有化部署许可（年度）",
       spec: "200 坐席高可用集群部署许可",
       unit: "套/年",
       quantity: 1.0,
@@ -821,7 +821,7 @@ fn Store::seed_if_empty(
     {
       catalog_item_id: "cat-seed-1",
       code: "SKU-ENT-001",
-      name: "DooTask 企业私有化部署许可（年度）",
+      name: "企业协同平台私有化部署许可（年度）",
       spec: "支持 200 坐席高可用集群部署",
       unit: "套/年",
       quantity: 1.0,
@@ -891,7 +891,7 @@ fn Store::seed_if_empty(
     {
       catalog_item_id: "cat-seed-1",
       code: "SKU-ENT-001",
-      name: "DooTask 企业私有化部署许可（年度）",
+      name: "企业协同平台私有化部署许可（年度）",
       spec: "支持 200 坐席高可用集群部署（赠首年基础 SLA）",
       unit: "套/年",
       quantity: 1.0,

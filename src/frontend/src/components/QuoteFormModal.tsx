@@ -244,7 +244,7 @@ export function QuoteFormModal({
     if (picked) {
       setCcUsers(picked)
     } else {
-      await showToast('info', '请在 DooTask 客户端内使用原生选人组件')
+      await showToast('info', '请在工作台内使用原生选人组件')
     }
   }
 

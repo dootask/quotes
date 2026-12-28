@@ -187,7 +187,7 @@ export function QuoteDetailDrawer({
       projectId: q.projectId || undefined,
     })
     if (res === 'unsupported') {
-      await showToast('info', '请在 DooTask 客户端内使用一键创建跟进任务')
+      await showToast('info', '请在工作台内使用一键创建跟进任务')
     }
   }
 

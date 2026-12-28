@@ -14,8 +14,8 @@ Stop emailing "Final_Quote_v8.xlsx" back and forth. Pick items from your price c
 - **Reusable Price Catalog**: Maintain SKUs, specs, units, standard unit prices, internal costs, and default tax rates—with Excel import/export so reps pick verified items in seconds.
 - **Multi-Version Revisions & Price Deltas**: Spin up V2/V3 whenever a client negotiates, with clear price differences against the previous round. Once signed, the confirmed version locks permanently with a tamper-proof fingerprint so agreed terms can never be quietly edited.
 - **Tax Separation & Strictly Private Margins**: Handle CNY, USD, EUR, and HKD with per-line discounts, order-level discounts, and multi-rate tax calculations. Internal cost, gross profit, margin percentage, and floor-price notes stay strictly hidden from client links and A4 printouts.
-- **Login-Free Client Sign-Off & View Tracking**: Share a link or QR code with optional passcode protection and custom expiry, or embed it in your client portal. See how many times a client opened the quote, let them sign by hand or one-click stamp, or receive structured change requests right in DooTask chat. Expired and voided quotes automatically switch to read-only notices.
-- **A4 Printouts & Team Follow-Up**: Print or save clean A4 quotes and statements as PDF (including company header, bank details, and RMB amount in words for CNY), export Excel ledgers, notify DooTask groups, or create follow-up tasks directly.
+- **Login-Free Client Sign-Off & View Tracking**: Share a link or QR code with optional passcode protection and custom expiry, or embed it in your client portal. See how many times a client opened the quote, let them sign by hand or one-click stamp, or receive structured change requests right in workspace chat. Expired and voided quotes automatically switch to read-only notices.
+- **A4 Printouts & Team Follow-Up**: Print or save clean A4 quotes and statements as PDF (including company header, bank details, and RMB amount in words for CNY), export Excel ledgers, notify chat groups, or create follow-up tasks directly.
 
 ## Who Uses It
 

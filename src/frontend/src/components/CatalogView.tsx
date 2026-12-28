@@ -432,7 +432,7 @@ export function CatalogView() {
                   type="text"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  placeholder="例如：DooTask 企业私有化部署许可"
+                  placeholder="例如：企业协同平台私有化部署许可"
                   className="qt-input"
                 />
               </div>
